@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Can My PC Run The Witcher 3: Wild Hunt? — System Requirements & FPS Check</title>
+  <meta name="description" content="Check if your PC can run The Witcher 3: Wild Hunt. Minimum requirements: Intel Core i5-2500K / AMD Phenom II X4 940, NVIDIA GTX 1060 6GB / AMD RX 580 8GB, 8 GB RAM. See recommended specs and get an instant compatibility result." />
+  <meta name="keywords" content="can my pc run The Witcher 3, The Witcher 3 system requirements, The Witcher 3 minimum requirements, The Witcher 3 recommended requirements, The Witcher 3 pc requirements" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://canmypcrun.app/can-i-run-the-witcher-3" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://canmypcrun.app/can-i-run-the-witcher-3" />
+  <meta property="og:title" content="Can My PC Run The Witcher 3: Wild Hunt?" />
+  <meta property="og:description" content="The Witcher 3: Wild Hunt is a story-driven open-world RPG set in a visually stunning fantasy universe. As monster hunter Geralt of Rivia, make meaningful choices and experience their consequences across a massive world full of characters and adventures." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Can My PC Run The Witcher 3: Wild Hunt?" />
+  <meta name="twitter:description" content="The Witcher 3: Wild Hunt is a story-driven open-world RPG set in a visually stunning fantasy universe. As monster hunter Geralt of Rivia, make meaningful choices and experience their consequences across a massive world full of characters and adventures." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐺</text></svg>" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Can My PC Run The Witcher 3: Wild Hunt?",
+    "description": "The Witcher 3: Wild Hunt is a story-driven open-world RPG set in a visually stunning fantasy universe. As monster hunter Geralt of Rivia, make meaningful choices and experience their consequences across a massive world full of characters and adventures.",
+    "url": "https://canmypcrun.app/can-i-run-the-witcher-3",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://canmypcrun.app"},
+        {"@type":"ListItem","position":2,"name":"Games","item":"https://canmypcrun.app/#games"},
+        {"@type":"ListItem","position":3,"name":"The Witcher 3: Wild Hunt","item":"https://canmypcrun.app/can-i-run-the-witcher-3"}
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="../index.html" class="nav-logo">Can My PC <span>Run?</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">All Games</a></li>
+        <li><a href="../can-i-run-gta-v/index.html">GTA V</a></li>
+        <li><a href="../can-i-run-fortnite/index.html">Fortnite</a></li>
+        <li><a href="../can-i-run-valorant/index.html">Valorant</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main id="root" role="main" aria-live="polite">
+    <div class="container" style="text-align:center;padding:5rem 0;">
+      <div style="font-size:2.5rem;margin-bottom:1rem;animation:pulse 1.5s infinite;">🐺</div>
+      <p style="color:var(--text-3);font-family:var(--font-mono);font-size:0.8rem;letter-spacing:1px;">LOADING...</p>
+    </div>
+  </main>
+  <style>@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}</style>
+  <script>
+    // Override fetch for games.json path in subdirectory
+    const _fetch = window.fetch;
+    window.fetch = function(url, opts) {
+      if (url === 'games.json') return _fetch('../games.json', opts);
+      return _fetch(url, opts);
+    };
+    // Set slug for router
+    window.__GAME_SLUG__ = 'the-witcher-3';
+  </script>
+  <script src="../script.js"></script>
+  <script>
+    // Override getSlug to return hardcoded slug for static pages
+    window.getSlug = function() { return window.__GAME_SLUG__; };
+  </script>
+</body>
+</html>

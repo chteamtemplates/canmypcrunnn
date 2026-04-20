@@ -1,0 +1,696 @@
+{
+  "version": "1.0",
+  "last_updated": "2025",
+  "games": [
+    {
+      "id": "gta-v",
+      "name": "GTA V",
+      "fullName": "Grand Theft Auto V",
+      "genre": "Open World",
+      "icon": "🚗",
+      "year": 2015,
+      "developer": "Rockstar Games",
+      "description": "Grand Theft Auto V is a massive open-world action-adventure game set in the fictional state of San Andreas. With three playable protagonists, a sprawling story mode, and the ever-expanding GTA Online, it remains one of the best-selling games ever made.",
+      "slug": "gta-v",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-3470 / AMD X8 FX-8350",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 660 2GB / AMD HD 7870 2GB",
+        "gpu_tier": 1,
+        "storage_gb": 72,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-4770K / AMD Ryzen 5 1500X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 5600 XT",
+        "gpu_tier": 2,
+        "storage_gb": 72,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg"
+    },
+    {
+      "id": "fortnite",
+      "name": "Fortnite",
+      "fullName": "Fortnite",
+      "genre": "Battle Royale",
+      "icon": "🎯",
+      "year": 2017,
+      "developer": "Epic Games",
+      "description": "Fortnite is a free-to-play battle royale phenomenon where 100 players drop into a colorful island, build structures, and fight to be the last one standing. With constant seasonal updates and pop culture crossovers, it's always evolving.",
+      "slug": "fortnite",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-7300U / AMD Ryzen 3 3300U",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 960 / AMD RX 470",
+        "gpu_tier": 1,
+        "storage_gb": 29,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700 / AMD Ryzen 7 3700X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 3070 / AMD RX 6700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 29,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn1.epicgames.com/offer/fn/FN_CH1_S4_Social_KeyArt_2560x1440-2560x1440-b2a8180b7c2230f7ae3ee6e3c7eb498e.jpg"
+    },
+    {
+      "id": "valorant",
+      "name": "Valorant",
+      "fullName": "Valorant",
+      "genre": "Tactical FPS",
+      "icon": "🔫",
+      "year": 2020,
+      "developer": "Riot Games",
+      "description": "Valorant is a precise 5v5 character-based tactical shooter. Choose from a diverse roster of agents with unique abilities, and combine strategy with sharp gunplay to eliminate the opposing team or defuse the spike.",
+      "slug": "valorant",
+      "minimum": {
+        "ram_gb": 4,
+        "cpu": "Intel Core i3-4150 / AMD Ryzen 3 1200",
+        "cpu_tier": 1,
+        "gpu": "NVIDIA GTX 1050 Ti / AMD R9 285",
+        "gpu_tier": 1,
+        "storage_gb": 10,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-9400F / AMD Ryzen 5 2600X",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+        "gpu_tier": 2,
+        "storage_gb": 10,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/fc5f6e6977a2e8e3620c6ac04b4a9b91c4da3e86-1920x1080.jpg"
+    },
+    {
+      "id": "warzone",
+      "name": "Warzone",
+      "fullName": "Call of Duty: Warzone",
+      "genre": "Battle Royale",
+      "icon": "💣",
+      "year": 2020,
+      "developer": "Infinity Ward / Raven Software",
+      "description": "Call of Duty: Warzone is a gritty, tactical free-to-play battle royale set in the Call of Duty universe. Drop into Verdansk, Rebirth Island, or Al Mazrah and fight for survival with the fastest gunplay in the genre.",
+      "slug": "warzone",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i3-6100 / AMD Ryzen 3 1200",
+        "cpu_tier": 1,
+        "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+        "gpu_tier": 2,
+        "storage_gb": 125,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1400",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA RTX 2080 / AMD RX 5700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 125,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/hero/mw-wz/WZ-Season-Three-Announce-TOUT.jpg"
+    },
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "fullName": "Minecraft",
+      "genre": "Sandbox",
+      "icon": "🧱",
+      "year": 2011,
+      "developer": "Mojang Studios",
+      "description": "Minecraft is the best-selling game of all time — a boundless sandbox where you mine, craft, and build anything imaginable in procedurally generated worlds. From survival mode to creative mode, it offers infinite replayability for all ages.",
+      "slug": "minecraft",
+      "minimum": {
+        "ram_gb": 4,
+        "cpu": "Intel Core i3-3210 / AMD A8-7600",
+        "cpu_tier": 1,
+        "gpu": "NVIDIA GTX 1050 / AMD RX 470",
+        "gpu_tier": 1,
+        "storage_gb": 4,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-4690 / AMD A10-7800",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 / AMD RX 5500 XT",
+        "gpu_tier": 2,
+        "storage_gb": 4,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1672970/header.jpg"
+    },
+    {
+      "id": "cyberpunk-2077",
+      "name": "Cyberpunk 2077",
+      "fullName": "Cyberpunk 2077",
+      "genre": "Action RPG",
+      "icon": "🌆",
+      "year": 2020,
+      "developer": "CD Projekt Red",
+      "description": "Cyberpunk 2077 is an open-world action RPG set in Night City, a megalopolis obsessed with power, glamour and body modification. Play as V, a mercenary outlaw going after a one-of-a-kind implant that is the key to immortality.",
+      "slug": "cyberpunk-2077",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i7-6700K / AMD Ryzen 5 1600",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 580 8GB",
+        "gpu_tier": 2,
+        "storage_gb": 70,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 3070 / AMD RX 6800 XT",
+        "gpu_tier": 3,
+        "storage_gb": 70,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg"
+    },
+    {
+      "id": "red-dead-redemption-2",
+      "name": "Red Dead 2",
+      "fullName": "Red Dead Redemption 2",
+      "genre": "Western RPG",
+      "icon": "🤠",
+      "year": 2019,
+      "developer": "Rockstar Games",
+      "description": "Red Dead Redemption 2 is an epic tale of life in America's unforgiving heartland. Set in 1899, play as Arthur Morgan and navigate the decline of the outlaw era across a vast, breathtaking open world with stunning detail.",
+      "slug": "red-dead-redemption-2",
+      "minimum": {
+        "ram_gb": 12,
+        "cpu": "Intel Core i7-4770K / AMD Ryzen 5 1500X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 480 4GB",
+        "gpu_tier": 2,
+        "storage_gb": 150,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i9-9900K / AMD Ryzen 9 3900X",
+        "cpu_tier": 4,
+        "gpu": "NVIDIA RTX 3080 / AMD RX 6900 XT",
+        "gpu_tier": 4,
+        "storage_gb": 150,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg"
+    },
+    {
+      "id": "fc-25",
+      "name": "FC 25",
+      "fullName": "EA Sports FC 25",
+      "genre": "Sports",
+      "icon": "⚽",
+      "year": 2024,
+      "developer": "EA Sports",
+      "description": "EA Sports FC 25 is the latest football simulation from EA Sports, featuring authentic clubs, leagues, players, and stadiums. With enhanced mechanics, revamped Ultimate Team, and expanded women's football, it's the most complete football game yet.",
+      "slug": "fc-25",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-6600K / AMD Ryzen 5 1600",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1050 Ti / AMD RX 570",
+        "gpu_tier": 1,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-6700 / AMD Ryzen 7 2700X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1660 Ti / AMD RX 5600 XT",
+        "gpu_tier": 2,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/2669320/header.jpg"
+    },
+    {
+      "id": "elden-ring",
+      "name": "Elden Ring",
+      "fullName": "Elden Ring",
+      "genre": "Action RPG",
+      "icon": "⚔️",
+      "year": 2022,
+      "developer": "FromSoftware",
+      "description": "Elden Ring is a critically acclaimed open-world action RPG developed by FromSoftware and written in collaboration with George R.R. Martin. Explore the Lands Between, battle fearsome demigods, and forge your own path as the Tarnished.",
+      "slug": "elden-ring",
+      "minimum": {
+        "ram_gb": 12,
+        "cpu": "Intel Core i5-8600K / AMD Ryzen 5 3600X",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 3GB / AMD RX 580 4GB",
+        "gpu_tier": 2,
+        "storage_gb": 60,
+        "os": "Windows 10/11 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700K / AMD Ryzen 5 3600X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1070 8GB / AMD RX Vega 56 8GB",
+        "gpu_tier": 3,
+        "storage_gb": 60,
+        "os": "Windows 10/11 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg"
+    },
+    {
+      "id": "cs2",
+      "name": "CS2",
+      "fullName": "Counter-Strike 2",
+      "genre": "Tactical FPS",
+      "icon": "🎮",
+      "year": 2023,
+      "developer": "Valve",
+      "description": "Counter-Strike 2 is the largest technical leap in Counter-Strike history, built on the Source 2 engine. With overhauled lighting, smoke grenades that interact with the environment, and updated maps, CS2 is the definitive competitive shooter.",
+      "slug": "cs2",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5 / AMD Ryzen 5",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 970 / AMD RX 480",
+        "gpu_tier": 1,
+        "storage_gb": 85,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7 / AMD Ryzen 7",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 2070 / AMD RX 5700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 85,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg"
+    },
+    {
+      "id": "apex-legends",
+      "name": "Apex Legends",
+      "fullName": "Apex Legends",
+      "genre": "Battle Royale",
+      "icon": "🦅",
+      "year": 2019,
+      "developer": "Respawn Entertainment",
+      "description": "Apex Legends is a fast-paced free-to-play battle royale hero shooter where legendary characters with powerful abilities team up to battle for glory, fame, and fortune on the fringes of the Frontier.",
+      "slug": "apex-legends",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i3-6300 / AMD FX-4350",
+        "cpu_tier": 1,
+        "gpu": "NVIDIA GTX 1050 Ti / AMD RX 570",
+        "gpu_tier": 1,
+        "storage_gb": 75,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i5-3570K / AMD Ryzen 5 2600X",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA RTX 2060 / AMD RX 6700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 75,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg"
+    },
+    {
+      "id": "forza-horizon-5",
+      "name": "Forza Horizon 5",
+      "fullName": "Forza Horizon 5",
+      "genre": "Racing",
+      "icon": "🏎️",
+      "year": 2021,
+      "developer": "Playground Games",
+      "description": "Forza Horizon 5 is an open-world racing game set in a breathtaking representation of Mexico. With hundreds of cars, dynamic seasons, and an enormous map to explore, it's the pinnacle of accessible yet deep racing games.",
+      "slug": "forza-horizon-5",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-4460 / AMD Ryzen 3 1200",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 970 / AMD RX 470",
+        "gpu_tier": 1,
+        "storage_gb": 110,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i5-8400 / AMD Ryzen 5 1500X",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA RTX 3080 Ti / AMD RX 6800 XT",
+        "gpu_tier": 4,
+        "storage_gb": 110,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1551360/header.jpg"
+    },
+    {
+      "id": "rainbow-six-siege",
+      "name": "R6 Siege",
+      "fullName": "Rainbow Six Siege",
+      "genre": "Tactical FPS",
+      "icon": "🛡️",
+      "year": 2015,
+      "developer": "Ubisoft Montreal",
+      "description": "Rainbow Six Siege is a tactical shooter built around teamwork, destruction, and intense close-quarters combat. Choose from dozens of operators with unique gadgets and master the art of breaching, defending, and outsmarting the enemy.",
+      "slug": "rainbow-six-siege",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-2500K / AMD FX-8120",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1050 Ti / AMD RX 570",
+        "gpu_tier": 1,
+        "storage_gb": 85,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-4790K / AMD Ryzen 5 3600X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1660 Ti / AMD RX 580",
+        "gpu_tier": 2,
+        "storage_gb": 85,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/359550/header.jpg"
+    },
+    {
+      "id": "pubg",
+      "name": "PUBG",
+      "fullName": "PUBG: Battlegrounds",
+      "genre": "Battle Royale",
+      "icon": "🪖",
+      "year": 2017,
+      "developer": "Krafton",
+      "description": "PUBG: Battlegrounds is the original battle royale game that started it all. Up to 100 players parachute onto a massive island and scavenge for weapons and equipment to kill others while avoiding getting killed themselves in an ever-shrinking safe zone.",
+      "slug": "pubg",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-4430 / AMD Ryzen 5 1600",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 3GB / AMD RX 580",
+        "gpu_tier": 2,
+        "storage_gb": 40,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700K / AMD Ryzen 7 2700X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 2070 / AMD RX 5700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 40,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg"
+    },
+    {
+      "id": "the-witcher-3",
+      "name": "The Witcher 3",
+      "fullName": "The Witcher 3: Wild Hunt",
+      "genre": "Action RPG",
+      "icon": "🐺",
+      "year": 2015,
+      "developer": "CD Projekt Red",
+      "description": "The Witcher 3: Wild Hunt is a story-driven open-world RPG set in a visually stunning fantasy universe. As monster hunter Geralt of Rivia, make meaningful choices and experience their consequences across a massive world full of characters and adventures.",
+      "slug": "the-witcher-3",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-2500K / AMD Phenom II X4 940",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 580 8GB",
+        "gpu_tier": 2,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-4790K / AMD Ryzen 5 3600X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 2070 / AMD RX 5700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg"
+    },
+    {
+      "id": "resident-evil-4",
+      "name": "Resident Evil 4",
+      "fullName": "Resident Evil 4 Remake",
+      "genre": "Survival Horror",
+      "icon": "🧟",
+      "year": 2023,
+      "developer": "Capcom",
+      "description": "Resident Evil 4 Remake is a reimagining of the legendary survival horror classic. Leon S. Kennedy is sent on a mission to rescue the US President's kidnapped daughter in a remote European village. Stunning visuals, refined gameplay, and expanded story.",
+      "slug": "resident-evil-4",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1070 / AMD RX 5700",
+        "gpu_tier": 2,
+        "storage_gb": 60,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-9700K / AMD Ryzen 5 5600X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 2080 / AMD RX 6800",
+        "gpu_tier": 4,
+        "storage_gb": 60,
+        "os": "Windows 10/11 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg"
+    },
+    {
+      "id": "hogwarts-legacy",
+      "name": "Hogwarts Legacy",
+      "fullName": "Hogwarts Legacy",
+      "genre": "Action RPG",
+      "icon": "🧙",
+      "year": 2023,
+      "developer": "Avalanche Software",
+      "description": "Hogwarts Legacy is an immersive open-world action RPG set in the world of Harry Potter in the 1800s. Attend classes, master spells, tend magical beasts, and uncover a hidden truth about the wizarding world — the story is yours to write.",
+      "slug": "hogwarts-legacy",
+      "minimum": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA GTX 1080 Ti / AMD RX 5700 XT",
+        "gpu_tier": 2,
+        "storage_gb": 85,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-8700K / AMD Ryzen 5 5600X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 2080 Ti / AMD RX 6800 XT",
+        "gpu_tier": 4,
+        "storage_gb": 85,
+        "os": "Windows 10/11 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg"
+    },
+    {
+      "id": "spider-man-remastered",
+      "name": "Spider-Man",
+      "fullName": "Marvel's Spider-Man Remastered",
+      "genre": "Action Adventure",
+      "icon": "🕷️",
+      "year": 2022,
+      "developer": "Insomniac Games",
+      "description": "Marvel's Spider-Man Remastered brings New York's most iconic hero to PC. Swing through Manhattan, web-sling across rooftops, and battle a roster of iconic Marvel villains in a rich narrative built around both Peter Parker and Spider-Man.",
+      "slug": "spider-man-remastered",
+      "minimum": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i5-4670 / AMD Ryzen 5 1600",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 960 / AMD RX 470",
+        "gpu_tier": 1,
+        "storage_gb": 75,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i5-8600K / AMD Ryzen 5 3600X",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA RTX 3070 / AMD RX 6700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 75,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/header.jpg"
+    },
+    {
+      "id": "assassins-creed-valhalla",
+      "name": "AC Valhalla",
+      "fullName": "Assassin's Creed Valhalla",
+      "genre": "Action RPG",
+      "icon": "🪓",
+      "year": 2020,
+      "developer": "Ubisoft Montreal",
+      "description": "Assassin's Creed Valhalla lets you live the brutal life of a Viking raider. Lead your clan from Norway to England, build settlements, forge alliances, and discover the truth behind a conspiracy that threatens to destroy everything you hold dear.",
+      "slug": "assassins-creed-valhalla",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i5-4460 / AMD Ryzen 3 1200",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1080 / AMD RX 570",
+        "gpu_tier": 2,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-6700K / AMD Ryzen 7 1700X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 3060 Ti / AMD RX 6700 XT",
+        "gpu_tier": 3,
+        "storage_gb": 50,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg"
+    },
+    {
+      "id": "far-cry-6",
+      "name": "Far Cry 6",
+      "fullName": "Far Cry 6",
+      "genre": "FPS",
+      "icon": "🌴",
+      "year": 2021,
+      "developer": "Ubisoft Toronto",
+      "description": "Far Cry 6 drops you into the explosive open world of Yara, a tropical paradise frozen in time and ruled by a ruthless dictator. As guerrilla fighter Dani Rojas, ignite a revolution using weapons fashioned from everyday items alongside a ragtag resistance.",
+      "slug": "far-cry-6",
+      "minimum": {
+        "ram_gb": 8,
+        "cpu": "Intel Core i7-4770K / AMD Ryzen 5 1600",
+        "cpu_tier": 2,
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 570",
+        "gpu_tier": 2,
+        "storage_gb": 60,
+        "os": "Windows 10 64-bit"
+      },
+      "recommended": {
+        "ram_gb": 16,
+        "cpu": "Intel Core i7-7700K / AMD Ryzen 7 3700X",
+        "cpu_tier": 3,
+        "gpu": "NVIDIA RTX 3070 / AMD RX 6800 XT",
+        "gpu_tier": 3,
+        "storage_gb": 60,
+        "os": "Windows 10 64-bit"
+      },
+      "coverImage": "https://cdn.akamai.steamstatic.com/steam/apps/2369390/header.jpg"
+    }
+  ],
+  "cpu_tiers": {
+    "1": {
+      "label": "Intel Core i3 / AMD Ryzen 3",
+      "examples": "i3-10100, Ryzen 3 3100"
+    },
+    "2": {
+      "label": "Intel Core i5 / AMD Ryzen 5",
+      "examples": "i5-10400, Ryzen 5 3600"
+    },
+    "3": {
+      "label": "Intel Core i7 / AMD Ryzen 7",
+      "examples": "i7-10700K, Ryzen 7 3700X"
+    },
+    "4": {
+      "label": "Intel Core i9 / AMD Ryzen 9",
+      "examples": "i9-12900K, Ryzen 9 5900X"
+    }
+  },
+  "gpu_tiers": {
+    "1": {
+      "label": "Entry-level",
+      "examples": "GTX 1050 Ti / RX 570",
+      "vram": "4GB"
+    },
+    "2": {
+      "label": "Mid-range",
+      "examples": "GTX 1660 / RX 5600 XT",
+      "vram": "6GB"
+    },
+    "3": {
+      "label": "High-end",
+      "examples": "RTX 3070 / RX 6700 XT",
+      "vram": "8GB"
+    },
+    "4": {
+      "label": "Enthusiast",
+      "examples": "RTX 3080+ / RX 6900 XT",
+      "vram": "10GB+"
+    }
+  },
+  "affiliates": {
+    "ram": [
+      {
+        "label": "Corsair 16GB DDR4 3200MHz",
+        "url": "#affiliate-ram-1",
+        "price": "$49.99",
+        "tag": "Best Value"
+      },
+      {
+        "label": "G.Skill Trident Z 32GB DDR5",
+        "url": "#affiliate-ram-2",
+        "price": "$89.99",
+        "tag": "Editor's Pick"
+      }
+    ],
+    "gpu": [
+      {
+        "label": "NVIDIA RTX 3070 (8GB)",
+        "url": "#affiliate-gpu-1",
+        "price": "$499.99",
+        "tag": "Best Mid-Range"
+      },
+      {
+        "label": "NVIDIA RTX 4080 (16GB)",
+        "url": "#affiliate-gpu-2",
+        "price": "$999.99",
+        "tag": "High-End King"
+      },
+      {
+        "label": "AMD RX 7800 XT (16GB)",
+        "url": "#affiliate-gpu-3",
+        "price": "$479.99",
+        "tag": "AMD Pick"
+      }
+    ],
+    "ssd": [
+      {
+        "label": "Samsung 970 EVO Plus 1TB NVMe",
+        "url": "#affiliate-ssd-1",
+        "price": "$79.99",
+        "tag": "Fastest Load Times"
+      },
+      {
+        "label": "WD Black SN770 2TB NVMe",
+        "url": "#affiliate-ssd-2",
+        "price": "$99.99",
+        "tag": "Best Capacity"
+      }
+    ]
+  }
+}
